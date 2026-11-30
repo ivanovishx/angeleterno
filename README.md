@@ -77,6 +77,11 @@ permanentes hay que publicar el servidor completo (ver "Producción").
 
 Para generarla localmente: `npm run build:demo` (sale en `dist/`).
 
+**Dominio propio (angeleterno.com):** el workflow toma la ruta del sitio de la configuración de GitHub Pages
+(`actions/configure-pages`), así que con dominio propio compila para la raíz sin cambiar nada. DNS en Namecheap:
+registros `A` de `@` a `185.199.108.153`, `185.199.109.153`, `185.199.110.153` y `185.199.111.153`, y `CNAME` de `www`
+a `ivanovishx.github.io`.
+
 ## Producción
 
 ```bash
